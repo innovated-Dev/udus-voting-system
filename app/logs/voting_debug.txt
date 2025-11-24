@@ -1,0 +1,10 @@
+[2025-11-24 01:51:40] INFO: Vote submitted successfully | {"vote_id":1,"user":"25\/310\/002","position":1,"candidate":2}
+[2025-11-24 01:51:40] INFO: Vote submitted successfully | {"vote_id":2,"user":"25\/310\/002","position":3,"candidate":5}
+[2025-11-24 01:51:40] INFO: Vote submitted successfully | {"vote_id":3,"user":"25\/310\/002","position":4,"candidate":7}
+[2025-11-24 01:51:40] INFO: Vote submitted successfully | {"vote_id":4,"user":"25\/310\/002","position":2,"candidate":4}
+[2025-11-24 01:51:40] INFO: Vote submitted successfully | {"vote_id":5,"user":"25\/310\/002","position":5,"candidate":10}
+[2025-11-24 01:56:13] INFO: User already voted for position | {"admission":"25\/310\/002","position":2}
+[2025-11-24 01:56:13] INFO: User already voted for position | {"admission":"25\/310\/002","position":1}
+[2025-11-24 01:56:13] INFO: User already voted for position | {"admission":"25\/310\/002","position":3}
+[2025-11-24 01:56:13] INFO: User already voted for position | {"admission":"25\/310\/002","position":4}
+[2025-11-24 01:56:13] INFO: User already voted for position | {"admission":"25\/310\/002","position":5}

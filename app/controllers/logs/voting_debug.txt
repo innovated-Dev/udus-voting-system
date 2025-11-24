@@ -1,0 +1,5 @@
+[2025-11-24 01:33:13] INFO: Vote attempt | {"user":"25\/310\/002","candidate":"2"}
+[2025-11-24 01:33:13] INFO: Vote attempt | {"user":"25\/310\/002","candidate":"4"}
+[2025-11-24 01:33:13] INFO: Vote attempt | {"user":"25\/310\/002","candidate":"5"}
+[2025-11-24 01:33:13] INFO: Vote attempt | {"user":"25\/310\/002","candidate":"7"}
+[2025-11-24 01:33:13] INFO: Vote attempt | {"user":"25\/310\/002","candidate":"10"}

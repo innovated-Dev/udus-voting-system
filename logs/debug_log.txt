@@ -1,0 +1,95 @@
+2025-11-12 16:47:40 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 16:47:40 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 16:47:40 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 16:47:40 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 16:47:40 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 16:48:37 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 16:48:37 - Vote inserted: ADMIN001 -> 4 (id 1)
+2025-11-12 16:48:37 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 16:48:37 - User already voted: ADMIN001
+2025-11-12 16:48:37 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 16:48:37 - User already voted: ADMIN001
+2025-11-12 16:48:37 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 16:48:37 - User already voted: ADMIN001
+2025-11-12 16:48:37 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 16:48:37 - User already voted: ADMIN001
+2025-11-12 16:52:04 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 16:52:04 - Vote inserted: ADMIN001 -> 4 (id 1)
+2025-11-12 16:52:04 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 16:52:04 - User already voted: ADMIN001
+2025-11-12 16:52:04 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 16:52:04 - User already voted: ADMIN001
+2025-11-12 16:52:04 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 16:52:04 - User already voted: ADMIN001
+2025-11-12 16:52:04 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 16:52:04 - User already voted: ADMIN001
+2025-11-12 16:53:46 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 16:53:46 - User already voted: ADMIN001
+2025-11-12 16:53:46 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 16:53:46 - User already voted: ADMIN001
+2025-11-12 16:53:46 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 16:53:46 - User already voted: ADMIN001
+2025-11-12 16:53:46 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 16:53:46 - User already voted: ADMIN001
+2025-11-12 16:53:46 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 16:53:46 - User already voted: ADMIN001
+2025-11-12 16:53:56 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 16:53:56 - User already voted: ADMIN001
+2025-11-12 16:53:56 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 16:53:56 - User already voted: ADMIN001
+2025-11-12 16:53:56 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 16:53:56 - User already voted: ADMIN001
+2025-11-12 16:53:56 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 16:53:56 - User already voted: ADMIN001
+2025-11-12 16:53:56 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 16:53:56 - User already voted: ADMIN001
+2025-11-12 16:56:57 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 16:56:57 - Vote inserted: ADMIN001 -> 1 (id 2)
+2025-11-12 16:56:57 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 16:56:57 - User already voted: ADMIN001
+2025-11-12 16:56:57 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 16:56:57 - User already voted: ADMIN001
+2025-11-12 16:56:57 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 16:56:57 - User already voted: ADMIN001
+2025-11-12 16:56:57 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 16:56:57 - User already voted: ADMIN001
+2025-11-12 16:59:27 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 16:59:27 - Vote inserted: ADMIN001 -> 3 (id 3)
+2025-11-12 16:59:27 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 16:59:27 - Vote inserted: ADMIN001 -> 1 (id 4)
+2025-11-12 16:59:27 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 16:59:27 - Vote inserted: ADMIN001 -> 2 (id 5)
+2025-11-12 16:59:27 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 16:59:27 - Vote inserted: ADMIN001 -> 5 (id 6)
+2025-11-12 16:59:27 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 16:59:27 - Vote inserted: ADMIN001 -> 4 (id 7)
+2025-11-12 17:05:19 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 17:05:19 - Vote inserted: ADMIN001 -> 2 (id 8)
+2025-11-12 17:05:19 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 17:05:19 - Vote inserted: ADMIN001 -> 3 (id 9)
+2025-11-12 17:05:19 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 17:05:19 - Vote inserted: ADMIN001 -> 5 (id 10)
+2025-11-12 17:05:19 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 17:05:19 - Vote inserted: ADMIN001 -> 4 (id 11)
+2025-11-12 17:05:19 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 17:05:19 - Vote inserted: ADMIN001 -> 1 (id 12)
+2025-11-12 17:06:43 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 17:06:43 - Vote inserted: ADMIN001 -> 1 (id 13)
+2025-11-12 17:06:43 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 17:06:43 - Vote inserted: ADMIN001 -> 3 (id 14)
+2025-11-12 17:06:43 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 17:06:43 - Vote inserted: ADMIN001 -> 2 (id 15)
+2025-11-12 17:06:43 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 17:06:43 - Vote inserted: ADMIN001 -> 4 (id 16)
+2025-11-12 17:06:43 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 17:06:43 - Vote inserted: ADMIN001 -> 5 (id 17)
+2025-11-12 17:07:20 - vote.php called by: ADMIN001 candidate: 2
+2025-11-12 17:07:20 - Vote inserted: ADMIN001 -> 2 (id 18)
+2025-11-12 17:07:20 - vote.php called by: ADMIN001 candidate: 3
+2025-11-12 17:07:20 - Vote inserted: ADMIN001 -> 3 (id 19)
+2025-11-12 17:07:20 - vote.php called by: ADMIN001 candidate: 5
+2025-11-12 17:07:20 - Vote inserted: ADMIN001 -> 5 (id 20)
+2025-11-12 17:07:20 - vote.php called by: ADMIN001 candidate: 4
+2025-11-12 17:07:20 - Vote inserted: ADMIN001 -> 4 (id 21)
+2025-11-12 17:07:20 - vote.php called by: ADMIN001 candidate: 1
+2025-11-12 17:07:20 - Vote inserted: ADMIN001 -> 1 (id 22)
